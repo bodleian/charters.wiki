@@ -6,4 +6,5 @@ In general abbreviations at present (Oct. 2023) have been reproduced as they sta
 | esq. | esquire |
 | gent. | gentleman | 
 | kt. | knight |
+| K. | King |
 | p.a., per ann. | per annum |
